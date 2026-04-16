@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- ====== EDITABLE: SEO title & description ====== -->
+  <title>Kontak - Nama UMKM</title>
+  <meta name="description" content="Hubungi tim Nama UMKM untuk konsultasi layanan branding, website, dan digital marketing." />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Kontak - Nama UMKM" />
+  <meta property="og:description" content="Siap diskusi kebutuhan bisnis Anda? Hubungi kami sekarang." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="id_ID" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <!-- ====== EDITABLE: Brand / logo text ====== -->
+      <a class="brand" href="Home.html" aria-label="Beranda">
+        <!-- <span class="brand-badge">N</span> -->
+        <span>Company Profile</span>
+      </a>
+      <button class="nav-toggle" aria-label="Buka menu" data-nav-toggle>
+        <span></span>
+      </button>
+      <nav class="nav-menu" data-nav-menu aria-label="Navigasi utama">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="Home.html">Home</a></li>
+          <li><a class="nav-link" href="About.html">About</a></li>
+          <li><a class="nav-link" href="Services.html">Services</a></li>
+          <li><a class="nav-link" href="Contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" style="padding-bottom:3.1rem;">
+      <div class="container">
+        <div class="reveal">
+          <span class="kicker">Kontak</span>
+          <h1>Yuk Bahas Kebutuhan Bisnis Anda</h1>
+          <p>Kirim detail singkat, lalu tim kami akan menghubungi Anda secepatnya melalui WhatsApp.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-grid">
+        <article class="panel reveal">
+          <h2 class="section-title" style="font-size: 1.5rem;">Info Kontak</h2>
+          <!-- ====== EDITABLE: Contact information ====== -->
+          <p><strong>WhatsApp:</strong> +62 812-3456-7890</p>
+          <p><strong>Email:</strong> halo@namaumkm.com</p>
+          <p><strong>Alamat:</strong> Jl. Contoh No. 10, Kota Anda</p>
+          <p><strong>Jam Operasional:</strong> Senin - Sabtu, 08.00 - 17.00</p>
+          <a class="btn btn-primary" data-whatsapp-link data-wa-message="Halo, saya ingin konsultasi layanan.">Chat WhatsApp Sekarang</a>
+        </article>
+
+        <article class="panel reveal">
+          <h2 class="section-title" style="font-size: 1.5rem;">Form Kebutuhan</h2>
+          <form data-contact-form>
+            <div class="form-group">
+              <label for="nama">Nama</label>
+              <input id="nama" name="nama" type="text" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" required />
+            </div>
+            <div class="form-group">
+              <label for="kebutuhan">Kebutuhan Anda</label>
+              <textarea id="kebutuhan" name="kebutuhan" placeholder="Contoh: website company profile + desain konten media sosial" required></textarea>
+            </div>
+            <button class="btn btn-primary" type="submit">Kirim ke WhatsApp</button>
+            <p data-form-status style="margin-top: 0.75rem; color: #4b5563;"></p>
+          </form>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <small>&copy; <span data-current-year></span> Nama UMKM. All rights reserved.</small>
+      <a href="Home.html#testimoni">Lihat Testimoni</a>
+    </div>
+  </footer>
+
+  <a class="wa-float" aria-label="Chat WhatsApp" data-whatsapp-link>
+    WA
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
